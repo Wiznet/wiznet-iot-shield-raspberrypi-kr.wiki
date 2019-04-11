@@ -14,7 +14,7 @@
 * 활용 가이드
   * [Raspberry Pi와 Cat.M1 RNDIS를 활용한 사진 전송 가이드](https://github.com/Wiznet/wiznet-iot-shield-raspberrypi-kr/blob/master/docs/raspberrypi-guide-bg96-rndis.md)
 
-## Youtube
+## YouTube
 
 ### Raspberry Pi 기반으로 Cat.M1 응용 개발 시작하기
 
