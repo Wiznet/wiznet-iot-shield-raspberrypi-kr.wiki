@@ -18,4 +18,4 @@
 
 ### Raspberry Pi 기반으로 Cat.M1 응용 개발 시작하기
 
-[![Watch the video](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/imgs/youtube_raspberrypi_gettingstarted.png)](https://youtu.be/yERjOIvN7sE# # )
+[![Watch the video](https://github.com/Wiznet/wiznet-iot-shield-raspberrypi-kr/blob/master/docs/imgs/youtube_raspberrypi_gettingstarted.png)](https://youtu.be/yERjOIvN7sE)
