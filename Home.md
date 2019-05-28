@@ -9,10 +9,10 @@
   * [Hardware 가이드](https://github.com/Wiznet/wiznet-iot-shield-hardware-kr/blob/master/docs/wiot_hw_overview_n_settings.md)
 
 * 개발 환경 구축 및 시작하기
-  * [Raspberry Pi 기반으로 Cat.M1 디바이스 개발 시작하기](https://github.com/Wiznet/wiznet-iot-shield-raspberrypi-kr/blob/master/docs/raspberrypi_get_started.md)
+  * [Raspberry Pi 기반으로 Cat.M1 디바이스 개발 시작하기](https://github.com/Wiznet/wiznet-iot-shield-raspberrypi-kr/blob/master/docs/Raspberrypi_get_started.md)
 
 * 활용 가이드
-  * [Raspberry Pi와 Cat.M1 RNDIS를 활용한 사진 전송 가이드](https://github.com/Wiznet/wiznet-iot-shield-raspberrypi-kr/blob/master/docs/raspberrypi-guide-bg96-rndis.md)
+  * [Raspberry Pi와 Cat.M1 RNDIS를 활용한 사진 전송 가이드](https://github.com/Wiznet/wiznet-iot-shield-raspberrypi-kr/blob/master/docs/Raspberrypi_guide_all_rndis-datatransfer.md)
 
 ## YouTube
 
